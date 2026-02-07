@@ -1,0 +1,6 @@
+ultralytics
+mss
+pynput
+opencv-python
+numpy
+Pillow
